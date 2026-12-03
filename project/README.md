@@ -132,7 +132,8 @@ decision relevance, limitations, and reproducibility. See the completed
 - **Weeks 10–11:** full proposal + literature synthesis + working baseline
   checkpoint — this is **HW6** (`homework/hw6/`). Submit the updated record with
   the pre-analysis plan and lockbox rule committed.
-- **Week 14:** complete a paper draft and use the
+- **Week 14:** submit the
+  [`complete-paper draft and structured review`](WEEK14_PAPER_DRAFT.md), using
   [`PAPER_REVIEW_CHECKLIST.md`](PAPER_REVIEW_CHECKLIST.md) before finalizing the
   presentation.
 - **Week 15:** final presentation + report with code.
@@ -171,6 +172,24 @@ Four core artifacts are submitted together:
 4. **Research record** — `RESEARCH_RECORD.md` at the repository root, including the information
    contract, frozen plan and its commit, decision log, final evidence, limitations, and artifact
    index. This remains a separate inspectable file even when the report adapts parts of it.
+
+## Accepted submission formats
+
+A PDF is **not required**. Submit one clearly organized ZIP archive through
+Canvas, with a short README identifying the files and the command or notebook
+used to reproduce the final results.
+
+- **Presentation:** PDF, PowerPoint (`.pptx`), or self-contained HTML.
+- **Written report:** an executed notebook (`.ipynb`) for Pathway 1; or PDF,
+  Word (`.docx`), or self-contained HTML for Pathway 2.
+- **Reproducible analysis:** executed notebook files and/or documented scripts,
+  plus the package or environment information and data-access instructions.
+- **Research record:** the separate Markdown file `RESEARCH_RECORD.md`.
+
+Include the actual files in the ZIP. Do not submit only a Google Docs, Colab,
+GitHub, or other cloud link, because the linked content can change after the
+deadline. A private repository link may be included as a convenience after the
+instructor has access, but it does not replace the Canvas archive.
 
 The worked repository in `project/example/` demonstrates both routes with the
 same synthetic analysis: its expanded notebook illustrates Pathway 1, while its

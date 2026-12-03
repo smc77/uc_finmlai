@@ -42,6 +42,11 @@ brief, milestones, and worked example. In Week 6, begin with
 [`project/WEEK6_CHECKPOINT.md`](project/WEEK6_CHECKPOINT.md) and copy the
 research-record template into your own project repository.
 
+**Week 14 paper draft:** follow
+[`project/WEEK14_PAPER_DRAFT.md`](project/WEEK14_PAPER_DRAFT.md). PDF is one
+accepted format, not a requirement; executed notebooks, self-contained HTML,
+and Word documents are also accepted as described there.
+
 ## Getting started
 
 1. **Clone the repository** (once):
